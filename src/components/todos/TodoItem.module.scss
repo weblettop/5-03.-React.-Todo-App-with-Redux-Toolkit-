@@ -1,0 +1,97 @@
+@import '../../styles/variables.scss';
+
+.item {
+  list-style: none;
+  padding: 16px 20px;
+  background: $bg-light;
+  border-bottom: 1px solid rgba(138, 133, 138, 0.4);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  &:hover {
+    background: rgba(138, 133, 138, 0.1);
+  }
+}
+
+.rowContainer {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+
+  color: $text-dark;
+  transition: color 0.2s;
+  font-size: 14px;
+  font-family: inherit;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  &:hover {
+    color: $text-muted;
+  }
+}
+
+.done {
+  text-decoration: line-through;
+  color: $text-main;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  margin-right: 15px;
+  border: 1px solid rgba(138, 133, 138, 0.4);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s;
+
+  &:hover {
+    border-color: $accent;
+  }
+}
+
+.checked {
+  background: linear-gradient(135deg, #55ddff, #c058f3);
+  border: none;
+}
+
+.checkIcon {
+  opacity: 1;
+}
+
+.deleteButton {
+  background: transparent;
+  border: none;
+  color: $text-muted;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s, color 0.2s;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: 10px;
+
+  &:hover {
+    color: #ff6b6b;
+  }
+
+  &.visible {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,62 @@
+@import '../../styles/variables.scss';
+
+.list {
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  background: $bg-light;
+
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 -6px 12px 0px rgba(0, 0, 0, 0.3);
+  min-width: 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  font-size: 14px;
+  color: $text-muted;
+  background: $bg-light;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 4px 12px 2px rgba(0, 0, 0, 0.3);
+  min-width: 0;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+}
+
+.filter {
+  background: inherit;
+  border: none;
+  color: $text-muted;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+
+  &:hover {
+    color: $text-main;
+  }
+
+  &.active {
+    color: $accent;
+  }
+}
+
+.clearButton {
+  background: inherit;
+  border: none;
+  color: $text-muted;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    color: $text-main;
+  }
+}

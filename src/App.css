@@ -1,0 +1,37 @@
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  min-height: 100vh;
+}
+
+.app::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 300px;
+  background-image: linear-gradient(
+      rgba(196, 151, 238, 0.8),
+      rgba(40, 26, 172, 0.8)
+    ),
+    url('/public/background-image.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.App.light {
+  color: #a7aaca;
+  background: #fafafa;
+}
+
+.App.dark {
+  color: #fafafa;
+  background: #161722;
+}
